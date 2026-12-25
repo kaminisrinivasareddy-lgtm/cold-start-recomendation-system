@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7fb">
+    <title>Shopwise Studio | Product Recommendations</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <a class="brand" href="#" aria-label="Shopwise Studio home" data-page="Dashboard">
+                <span class="brand-icon" aria-hidden="true">🛍️</span>
+                <span>Shopwise <strong>Studio</strong></span>
+            </a>
+            <p class="sidebar-caption">Customer intelligence, made useful.</p>
+            <div class="sidebar-label">WORKSPACE</div>
+            <nav class="navigation" aria-label="Main navigation">
+                <button class="nav-link active" type="button" data-page="Dashboard"><span>📊</span>Dashboard</button>
+                <button class="nav-link" type="button" data-page="Recommendations"><span>🎯</span>Recommendations</button>
+                <button class="nav-link" type="button" data-page="Customers"><span>👥</span>Customers</button>
+                <button class="nav-link" type="button" data-page="Products"><span>🛍️</span>Products</button>
+                <button class="nav-link" type="button" data-page="Model Evaluation"><span>🧠</span>Model evaluation</button>
+            </nav>
+            <div class="sidebar-bottom">
+                <div class="api-indicator"><span class="status-dot"></span><span id="api-status">Connecting to API</span></div>
+                <p>Local recommendation workspace</p>
+            </div>
+        </aside>
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <div class="breadcrumb">WORKSPACE <span>/</span> <strong id="current-section">Dashboard</strong></div>
+                    <h1 id="page-title">Store overview</h1>
+                </div>
+                <div class="topbar-badge"><span>✨</span> Cold-start recommendation studio</div>
+            </header>
+            <section id="page-content" aria-live="polite">
+                <div class="loading-card"><span class="spinner"></span> Loading your workspace…</div>
+            </section>
+            <footer class="footer">Shopwise Studio <span>·</span> Product insights powered by your local recommendation API</footer>
+        </main>
+    </div>
+</body>
+</html>
